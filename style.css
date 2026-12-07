@@ -50,6 +50,9 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
 }
 
 .intro {
+  display: grid;
+  align-items: center;
+  gap: 1.35rem;
   padding: clamp(1.4rem, 5vw, 3.2rem);
   border: 1px solid #725060;
   border-radius: 1.05rem;
@@ -60,6 +63,12 @@ h1, h2, p { margin: 0; }
 h1 { max-width: 19ch; font-size: clamp(2rem, 5.5vw, 3.4rem); line-height: 1.08; }
 .intro p { margin-top: 1.1rem; }
 .updated { color: var(--muted); font-size: .875rem; }
+.studio-logo { width: min(100%, 15rem); height: auto; border-radius: .65rem; }
+
+@media (min-width: 48rem) {
+  .intro { grid-template-columns: minmax(0, 1fr) minmax(0, 15rem); }
+  .studio-logo { justify-self: end; }
+}
 
 .sections {
   margin-top: 1.25rem;
